@@ -69,7 +69,7 @@ The global Governance, Risk, and Compliance (GRC) and IT/Business Risk Managemen
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[Trivy (`aquasecurity/trivy`)](https://github.com/aquasecurity/trivy)** [![GitHub Repo stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   Apache-2.0 all-in-one security scanner identifying CVEs, misconfigurations, exposed secrets, and license risks across containers, Kubernetes clusters, IaC, and code repositories.
@@ -159,4 +159,13 @@ Contributions are welcome! Open a Pull Request to add or update entries. Keep de
 
 ## ⚠️ Disclaimer
 
-This list is for informational purposes only. Pricing, valuations, and star counts are subject to change over time.
+This list is for informational purposes only. Pricing, valuations, and Stars_Counts are subject to change over time.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-IT-Business-Risk-Management&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-IT-Business-Risk-Management_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-IT-Business-Risk-Management_growth.svg">
+  </picture>
+</a>
